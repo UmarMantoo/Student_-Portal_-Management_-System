@@ -1,0 +1,14 @@
+# Student Portal Management System
+
+This is a mini project developed using Node.js and MongoDB.
+
+## Features
+- Student Registration
+- Login System
+- View Marks
+- Attendance
+
+## Technologies Used
+- Node.js
+- Express.js
+- MongoDB
